@@ -1,0 +1,17 @@
+{
+  "name": "selenuium-webdriver",
+  "version": "1.0.0",
+  "description": "selenium webdriver automation testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sudip",
+  "license": "ISC",
+  "devDependencies": {
+    "selenium-webdriver": "^4.39.0"
+  },
+  "dependencies": {
+    "chai": "^6.2.2"
+  }
+}
